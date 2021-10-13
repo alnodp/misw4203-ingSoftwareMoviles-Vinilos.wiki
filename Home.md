@@ -1,7 +1,5 @@
-# Vinilos
-
+# Proyecto Vinilos
 ### Integrantes
----
 | Nombre        | Correo                      |
 | ------------- | -------------               |
 | Andres López  | am.lopezr1@uniandes.edu.co  |
