@@ -30,3 +30,5 @@
 * Google meet para las reuniones acordadas.
 * Outlook para agendamiento de reuniones.
 * Sharepoint para comunicar los documentos de ofimática.
+
+## [Link al contrato del equipo](https://miso202115moviles.blob.core.windows.net/inception/ConformacionEquipo.pdf)
