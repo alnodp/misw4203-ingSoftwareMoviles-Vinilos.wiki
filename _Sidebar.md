@@ -9,4 +9,7 @@
 #### Iteración 2
 ---
 #### Iteración 3
+---
+#### Evidencia de reunión
+* [Actas de reunión](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Actas)
 
