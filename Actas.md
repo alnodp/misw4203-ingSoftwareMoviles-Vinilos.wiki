@@ -1,0 +1,6 @@
+# Actas de reunion
+
+Aquí se publicarán las actas de reunión que se realicen durante la semana
+
+## Semana 1
+* [Acta 11 de Octubre 2021](https://miso202115moviles.blob.core.windows.net/actas/11-oct-2021-acta.pdf)
