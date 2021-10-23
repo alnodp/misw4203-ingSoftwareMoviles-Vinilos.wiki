@@ -12,10 +12,11 @@
 > * Habiendo definido la HU Base, se procedió a realizar Planning Póker de las demás HU. Cada miembro estimaba según su experiencia la duración de cada HU, teniendo en cuenta la HU Base. Dado que la HU base era de 5 PHU, se consideró a la definición en la siguiente escala: 1, 3, 5 y 7.
 > * El proceso de definición no duró mucho debido a la similitud entre las HU y a que el equipo ya conoce sus velocidades de desarrollo.
 
-4. Asignación de HU a iteraciones:
+4. Asignación de HU's a iteraciones:
 > * En la primeras 2 iteraciones, con el fin de que el equipo se familiarice con el entorno, nos enfocaremos en llevar a cabo HU's relacionadas con consulta, cumpliendo con la cantidad de HU's a desarrollar según el curso.
 > * En la última iteración abordaremos la HU07 y la HU08, que son historias un poco más complejas relacionadas con la creación de objetos, lo cuál requiere validación de inputs.
 
+# Lista de HU's
 
 Definidas las historias y sus tiempos se elaboró el backlog de producto en JIRA. Para verlo, hacer clic en el siguiente [enlace](https://moviles202115.atlassian.net/jira/software/projects/PM2/boards/1/backlog).
 
