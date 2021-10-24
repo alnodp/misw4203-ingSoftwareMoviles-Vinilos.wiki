@@ -31,10 +31,5 @@
 * Outlook para agendamiento de reuniones.
 * Sharepoint para comunicar los documentos de ofimática.
 
-## Proceso de creación del backlog
-* Para la creación del backlog hemos tenido en cuenta las indicaciones de los tutores sobre los entregables mínimos en las semanas 5 y 8, lo que ha generado como resultado el backlog priorizado y con las Historias de usuario (HU) detalladas.
-* Para la estimación de las HU hemos usado la técnica de estimación por puntos de HU (PHU) basada en la comparación. Como historia base hemos seleccionado la HU02: Consultar la información detallada de un álbum.
-* Para la asignación de los PHU de las otras HU usamos la técnica planning poker y la secuencia de Fibonacci.
-
 ## [Link al contrato del equipo](https://miso202115moviles.blob.core.windows.net/inception/ConformacionEquipo.pdf)
 
