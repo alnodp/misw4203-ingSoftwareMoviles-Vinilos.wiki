@@ -1,6 +1,6 @@
 # Retrospectiva
 
-Metodología:
+##Metodología y resultados:
 
 Se realizó una retrospectiva utilizando las columnas sugeridas por la Estrella de Mar donde por cada item priorizado se generó un Item de acción para mejorar el siguiente Sprint, en el archivo que se adjunta los items de acción están resaltados con color azul.
 
