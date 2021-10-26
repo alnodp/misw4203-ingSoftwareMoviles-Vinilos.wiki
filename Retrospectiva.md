@@ -10,4 +10,4 @@ Finalmente se realizó una evaluación de la felicidad del equipo, que sirve par
 
 [Felicidad del equipo](https://miso202115moviles.blob.core.windows.net/inception/retrospective/HappinessInception.pdf)
 
-A partir de esta metodología se implementarán las acciones de mejora y se utilizarán como referencia para la siguiente retrospectiva.
+A partir de esta metodología se priorizarán e implementarán las acciones de mejora y se utilizarán como referencia para la siguiente retrospectiva.
