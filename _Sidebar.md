@@ -6,7 +6,7 @@
 * [Retrospectiva](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva)
 ---
 #### Iteración 1
----
+* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/IngSWmoviles-Grupo-202115/_layouts/15/Doc.aspx?sourcedoc=%7BADDCA3A7-6291-4A94-B0CB-E08F5C08203E%7D&file=Plan%20de%20pruebas.docx&action=default&mobileredirect=true)
 #### Iteración 2
 ---
 #### Iteración 3
