@@ -4,11 +4,11 @@
 
 ## Inventario Pruebas
 
-| Identificador prueba | Nombre Prueba                | Ubicacion Prueba en el proyecto                      | Descripcion Prueba                                                                                                                                                                                                              | Tipo de Prueba |
-|----------------------|-----------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|
-| P001                 | Prueba E2E HU Listar Albumes |  com.example.proyectomoviles.ListarAlbumesHUTest | La prueba navega a la sección de Albumes, comprueba que el RecyclerView haya cargado exitosamente, luego filtra los resultados buscando una canción específica y comprueba que dicha canción se encuentre en los resultados.  | E2E            |
-| | | | | |                                                                                                                                                                                                                                              
-| | | | | |                                                                                                                                                                                                                             
+| Identificador prueba | Nombre Prueba                | Ubicacion Prueba en el proyecto                      | Descripcion Prueba                                                                                                                                                                                                              | Tipo de Prueba | Identificador HU |
+|----------------------|-----------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|---------|
+| P001                 | Prueba E2E HU Listar Albumes |  com.example.proyectomoviles.ListarAlbumesHUTest | La prueba navega a la sección de Albumes, comprueba que el RecyclerView haya cargado exitosamente, luego filtra los resultados buscando una canción específica y comprueba que dicha canción se encuentre en los resultados.  | E2E            | HU001 |
+| | | | | | HU002 |                                                                                                                                                                                                                                              
+| | | | | | HU003 |                                                                                                                                                                                                                            
 
 ## Resultados pruebas en dispositivos:
 | ID Prueba/Dispositivo | Lollipop API 21 | Marshmallow API 23 | Nougat API 24 | Oreo API 26 | Pie API 28 | Q API 29 | R API 30 |
