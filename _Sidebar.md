@@ -9,6 +9,7 @@
 * [Documento estrategia de pruebas](https://miso202115moviles.blob.core.windows.net/sprint1/EstrategiaDePruebas.pdf)
 * [Resultados e inventario de pruebas](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-1)
 * [Diseño arquitectónico del sistema](https://miso202115moviles.blob.core.windows.net/sprint1/DisenioArquitectonicoDelSistema.pdf)
+* [Retrospectiva Iteracion 1](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-1)
 
 #### Iteración 2
 ---
