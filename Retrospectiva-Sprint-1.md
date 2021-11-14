@@ -8,7 +8,7 @@ Acá podemos ver la rapidez del equipo para cerrar las subtareas día a día, es
 
 ## Metodología y resultados:
 
-Se realizó una retrospectiva utilizando las columnas sugeridas por "Las casas de los tres cerditos", consulta más información acá: [Three little pigs](https://www.funretrospectives.com/three-little-pigs/) Esta retrospectiva está basada en crear una conversación donde podamos buscar mejoras para que nuestra bases se solidifiquen, allí por cada item priorizado se generó un Item de acción para mejorar el siguiente Sprint, en el archivo se adjuntan los items de acción, estos están resaltados con color azul.
+Se realizó una retrospectiva utilizando las columnas sugeridas por "Las casas de los tres cerditos", (consulta más información acá: [Three little pigs](https://www.funretrospectives.com/three-little-pigs/)) Esta retrospectiva está basada en crear una conversación donde podamos buscar mejoras para que nuestra bases se solidifiquen, allí por cada item priorizado se generó un Item de acción para mejorar el siguiente Sprint, en el archivo se adjuntan los items de acción, estos están resaltados con color azul.
 
 [Retrospectiva de Las casas de los tres cerditos](https://miso202115moviles.blob.core.windows.net/sprint1/retrospective/RetrospectivaCasasDeLosCerditos.pdf)
 
