@@ -15,6 +15,7 @@
 #### Iteración 2
 * [Documento de estrategia de pruebas - Draft](https://uniandes.sharepoint.com/:w:/r/sites/IngSWmoviles-Grupo-202115/_layouts/15/Doc.aspx?sourcedoc=%7B1F841698-CDA7-4CC8-899E-882BD0F46DAC%7D&file=Plan%20de%20pruebas%20-%20Iteraci%C3%B3n%20II.docx&action=default&mobileredirect=true&cid=36a91bd4-b1cb-4a96-97b8-e35f0815ddfb)
 * [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-Optimizaciones)
+* [Resultados e inventario de pruebas Sprint 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-2)
 ---
 #### Iteración 3
 ---
