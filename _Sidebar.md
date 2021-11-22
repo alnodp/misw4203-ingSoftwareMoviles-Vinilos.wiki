@@ -20,7 +20,7 @@
   1. [Optimizaciones de mayor escala](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Optimizaciones-de-mayor-escala)
   2. [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-Optimizaciones)
 
-* **Inventario de pruebas**
+* Inventario de pruebas
 
   1.  [Resultados Pruebas E2E](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-2)
   2.  [Resultados Pruebas Monkey](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Monkey-tests)
