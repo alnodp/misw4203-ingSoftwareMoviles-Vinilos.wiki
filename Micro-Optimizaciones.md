@@ -18,3 +18,6 @@ Se eliminaron los siguientes recursos no utilizados para disminuir el tamaño de
 - Se elimina el padre de un layout de album fragment que es innecesario
 - Se elimina el padre de un layout de artist fragment que es innecesario
 - Se elimina el padre de un layout de collector fragment que es innecesario
+
+### Hardcoded Strings
+- Se eliminan las string Hardcodeadas y se incluyen en el archivo strings.xml
