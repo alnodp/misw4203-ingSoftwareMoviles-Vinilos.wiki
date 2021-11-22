@@ -1,7 +1,7 @@
 # Retrospectiva
 
 ## Datos a considerar para la restrospectiva:
-
+En el siguiente link encontrará los reportes donde está la gráfica de velocidad y otros insumos basados en reportes obtenidos por el sprint 1:
 [Reportes JIRA Sprint 1, burndown chart, capacidad, e.t.c](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-1)
 
 ## Reflexión de la estimación de la iteración 1
