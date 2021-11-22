@@ -13,6 +13,6 @@ En las pruebas monkey decidimos no implementar ninguna limitación en los tests 
 
 ### Resultados obtenidos
 
-* Los resultados de las pruebas monkey en la aplicación fueron reveladoras ya que nos mostraron un bug en la aplicación, la cuál no abríamos visualizado realizando pruebas manuales. El error que se mostró fue que la app tiene un error al ejecutarse con el wifi apagado, donde a pesar de tener un CacheManager que envía una List vacía del modelo que corresponde, este tipo no es soportado por la aplicación y termina cayéndose. Dicho error será observado en una Issue para su respectiva evaluación y corrección.
+* Los resultados de las pruebas monkey en la aplicación fueron reveladoras ya que nos mostraron un bug en la aplicación, la cuál no habríamos visualizado realizando pruebas manuales. El error que se mostró fue que la app tiene un error al ejecutarse con el wifi apagado, donde a pesar de tener un CacheManager que envía una List vacía del modelo que corresponde, este tipo no es soportado por la aplicación y termina cayéndose. Dicho error será observado en una Issue para su respectiva evaluación y corrección.
 
 
