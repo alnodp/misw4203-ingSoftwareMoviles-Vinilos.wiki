@@ -1,4 +1,4 @@
-## Dispositivos testeados:
+## Pruebas:
 
 
 
