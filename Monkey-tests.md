@@ -1,4 +1,4 @@
-### Monkey tests con ADB
+## Monkey tests con ADB
 
 En las pruebas monkey decidimos no implementar ninguna limitación en los tests con el fin de que su ejecución explorará escenarios más allá de los que a nosotros se nos ocurriría explorar. Por este motivo, el proceso de ejecución de estos test fue:
 
