@@ -17,8 +17,6 @@
 * [Optimizaciones de mayor escala](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Optimizaciones-de-mayor-escala)
 * [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-Optimizaciones)
 * [Resultados e inventario de pruebas Sprint 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-2)
-* [Retrospectiva Iteracion 1](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-1)
-* [Reportes JIRA Iteracion 1](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-1)
 ---
 #### Iteración 3
 ---
