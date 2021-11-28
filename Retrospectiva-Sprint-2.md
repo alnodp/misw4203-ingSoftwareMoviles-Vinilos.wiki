@@ -5,7 +5,7 @@ En el siguiente link encontrará los reportes donde está la gráfica de velocid
 [Reportes JIRA Sprint 2, burndown chart, capacidad, e.t.c](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
 
 ## Reflexión de la estimación de la iteración 2
-En la iteración 2, se propuso un trabajo mayor con el fin de poder tener un sprint 3 con un dominio mayor del tema y facilidad. Se lograron los resultados aunque con un esfuerzo más grande que el esperado por la materia. Sin embargo, creemos que dicho esfuerzo se va a reflejar en poder realizar las historias posteriores con menos problemas, por lo cual seguiremos con una velocidad de 15 Puntos de HU por sprint, esto en base a la información de los Reportes que se toma como insumo. Ya poseemos 6 HU y únicamente nos faltan 2 para terminar el desarrollo de la aplicación; pero reconocemos que existe un trabajo adicional por las tareas de accesbilidad.
+En la iteración 2, se propuso un trabajo mayor con el fin de poder tener un sprint 3 con un dominio mayor del tema y facilidad. Se lograron los resultados aunque con un esfuerzo más grande que el esperado por la materia. Sin embargo, creemos que dicho esfuerzo se va a reflejar en poder realizar las historias posteriores con menos problemas, por lo cual seguiremos con una velocidad de 15 Puntos de HU por sprint, esto en base a la información de los Reportes que se toma como insumo. Ya poseemos 6 HU y únicamente nos faltan 2 para terminar el desarrollo de la aplicación; pero reconocemos que existe un trabajo adicional por las tareas de accesibilidad.
 
 ## Metodología y resultados:
 
