@@ -15,6 +15,6 @@ Se realizó una retrospectiva utilizando las columnas sugeridas por "Las 3 L's, 
 
 Finalmente se realizó una evaluación de la felicidad del equipo, que sirve para conocer cómo se sintió el equipo con el Sprint 2, a partir de los resultados se priorizan las acciones enfocadas a mejorar las herramientas, en especial las relacionadas con el perfilamiento y Linter de Android Studio, tal como se muestra en el siguiente artefacto.
 
-[Felicidad del equipo](https://miso202115moviles.blob.core.windows.net/sprint1/retrospective/RetrospectivaHappinessRadar.pdf)
+[Felicidad del equipo](https://miso202115moviles.blob.core.windows.net/sprint2/retrospective/RetrospectivaHappinessRadar.pdf)
 
 A partir de esta metodología se priorizarán e implementarán las acciones de mejora y se utilizarán como referencia para la siguiente retrospectiva.
