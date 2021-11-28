@@ -28,12 +28,12 @@
 * [Retrospectiva Iteracion 1](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-1)
 * [Reportes JIRA Iteracion 1](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-1)
 * [Retrospectiva Iteracion 2]()
-* [Reportes JIRA Iteracion 2]()
+* [Reportes JIRA Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
 ---
 #### Iteración 3
 
 * [Retrospectiva Iteracion 2]()
-* [Reportes JIRA Iteracion 2]()
+* [Reportes JIRA Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
 
 ---
 #### Evidencias de reuniones
