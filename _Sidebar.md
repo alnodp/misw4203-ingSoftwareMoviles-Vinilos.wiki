@@ -40,7 +40,7 @@
 
 * Inventario de pruebas
   1.  Resultados Pruebas E2E
-  2.  Resultados Pruebas Monkey
+  2.  [Resultados Pruebas Monkey](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-pruebas-monkey)
 
 * Análisis de accesibilidad
 
