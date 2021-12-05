@@ -36,7 +36,7 @@
 * Perfilamiento Aplicacion
 * Optimizaciones
   1. [Optimizaciones de mayor escala](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Optimizaciones-de-mayor-escala.)
-  2. Micro-optimizaciones
+  2. [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-optimizaciones.)
 
 * Inventario de pruebas
   1.  Resultados Pruebas E2E
