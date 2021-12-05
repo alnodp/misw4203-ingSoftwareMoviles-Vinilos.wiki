@@ -16,3 +16,5 @@ Aquí se publicarán las actas de reunión que se realicen durante las semanas
 * [Acta 15 de noviembre 2021](https://miso202115moviles.blob.core.windows.net/actas/15-nov-2021-acta.pdf)
 ## Semana 7
 * [Acta 22 de noviembre 2021](https://miso202115moviles.blob.core.windows.net/actas/22-nov-2021.pdf)
+## Semana 8
+* [Acta 29 de noviembre 2021](https://miso202115moviles.blob.core.windows.net/actas/29-nov-2021.pdf)
