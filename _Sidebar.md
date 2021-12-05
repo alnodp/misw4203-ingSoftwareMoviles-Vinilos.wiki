@@ -33,8 +33,22 @@
 #### Iteración 3
 * [Diseño arquitectónico del sistema - Draft](https://uniandes.sharepoint.com/:w:/r/sites/IngSWmoviles-Grupo-202115/_layouts/15/Doc.aspx?sourcedoc=%7B5C591AFE-2BC2-48C3-B91B-331AD056EBC0%7D&file=Documento%20de%20arquitectura%20-%20Iteracion%203.docx&action=default&mobileredirect=true)
 * [Documento de estrategia de pruebas - Draft](https://uniandes.sharepoint.com/:w:/r/sites/IngSWmoviles-Grupo-202115/_layouts/15/Doc.aspx?sourcedoc=%7BB0924D5D-D24C-44F3-B730-E6E0180B311B%7D&file=Plan%20de%20pruebas%20-%20Iteraci%C3%B3n%20III.docx&action=default&mobileredirect=true)
+* Perfilamiento Aplicacion
+* Optimizaciones
+  1. Optimizaciones de mayor escala
+  2. Micro-optimizaciones
+
+* Inventario de pruebas
+  1.  Resultados Pruebas E2E
+  2.  Resultados Pruebas Monkey
+
+* Análisis de accesibilidad
+
 * [Retrospectiva Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-2)
 * [Reportes JIRA Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
+
+* Retrospectiva Iteracion 3
+* Reportes JIRA Iteracion 3
 
 ---
 #### Evidencias de reuniones
