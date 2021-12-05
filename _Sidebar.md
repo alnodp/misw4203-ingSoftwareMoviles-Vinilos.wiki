@@ -35,7 +35,7 @@
 * [Documento de estrategia de pruebas - Draft](https://uniandes.sharepoint.com/:w:/r/sites/IngSWmoviles-Grupo-202115/_layouts/15/Doc.aspx?sourcedoc=%7BB0924D5D-D24C-44F3-B730-E6E0180B311B%7D&file=Plan%20de%20pruebas%20-%20Iteraci%C3%B3n%20III.docx&action=default&mobileredirect=true)
 * Perfilamiento Aplicacion
 * Optimizaciones
-  1. Optimizaciones de mayor escala
+  1. [Optimizaciones de mayor escala](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Optimizaciones-de-mayor-escala.)
   2. Micro-optimizaciones
 
 * Inventario de pruebas
