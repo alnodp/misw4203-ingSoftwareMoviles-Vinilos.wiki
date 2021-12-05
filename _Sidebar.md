@@ -39,17 +39,13 @@
   2. [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-optimizaciones.)
 
 * Inventario de pruebas
-  1.  Resultados Pruebas E2E
+  1.  [Resultados Pruebas E2E](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-3)
   2.  [Resultados Pruebas Monkey](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-pruebas-monkey)
 
 * [Análisis de accesibilidad - Draft](https://uniandes.sharepoint.com/:w:/s/IngSWmoviles-Grupo-202115/EZ8BCwpbRp9PhHC-x9hHzaABnOpOfVB6TDdw7dyHuHSUKQ?e=uRPtLm)
 
 * [Retrospectiva Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-2)
 * [Reportes JIRA Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
-
-* Retrospectiva Iteracion 3
-* Reportes JIRA Iteracion 3
-
 ---
 #### Evidencias de reuniones
 * [Actas de reunión](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Actas)
