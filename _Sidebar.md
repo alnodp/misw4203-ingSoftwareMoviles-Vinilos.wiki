@@ -31,9 +31,9 @@
 * [Reportes JIRA Iteracion 2](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
 ---
 #### Iteración 3
-* [Diseño arquitectónico del sistema](https://uniandes.sharepoint.com/:b:/r/sites/IngSWmoviles-Grupo-202115/Documentos%20compartidos/Iteraci%C3%B3n%20III/Definitivos/Documento%20de%20arquitectura%20-%20Iteracion%203.pdf?csf=1&web=1&e=lEri7b)
-* [Documento de estrategia de pruebas](https://uniandes.sharepoint.com/:b:/r/sites/IngSWmoviles-Grupo-202115/Documentos%20compartidos/Iteraci%C3%B3n%20III/Definitivos/Plan%20de%20pruebas%20-%20Iteraci%C3%B3n%20III.pdf?csf=1&web=1&e=06UYXm)
-* [Perfilamiento aplicación](https://uniandes.sharepoint.com/:b:/s/IngSWmoviles-Grupo-202115/EctSYpZFOvVKlRIjTOjVzloBmnc2Ueu-5d2FmHUyDc_m4w?e=CmIpa3)
+* [Diseño arquitectónico del sistema](https://miso202115moviles.blob.core.windows.net/sprint3/Documentodearquitectura-Iteracion3.pdf)
+* [Documento de estrategia de pruebas](https://miso202115moviles.blob.core.windows.net/sprint3/Plandepruebas-Iteraci%C3%B3nIII.pdf)
+* [Perfilamiento aplicación](https://miso202115moviles.blob.core.windows.net/sprint3/PerfilamientoIteracion3.pdf)
 * Optimizaciones
   1. [Optimizaciones de mayor escala](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Optimizaciones-de-mayor-escala.)
   2. [Micro-optimizaciones](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Micro-optimizaciones.)
@@ -42,10 +42,10 @@
   1.  [Resultados Pruebas E2E](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-3)
   2.  [Resultados Pruebas Monkey](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-pruebas-monkey)
 
-* [Análisis de accesibilidad](https://uniandes.sharepoint.com/:b:/s/IngSWmoviles-Grupo-202115/EYFdtk9zBn9EpQlJpGmLkOgBZf4pH_QU-1myHiWfqgwPrw?e=d0FpfW)
+* [Análisis de accesibilidad](https://miso202115moviles.blob.core.windows.net/sprint3/ReporteAccesibilidad.pdf)
 
-* [Retrospectiva Iteracion 3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-2)
-* [Reportes JIRA Iteracion 3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
+* [Retrospectiva Iteracion 2-3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-2)
+* [Reportes JIRA Iteracion 2-3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
 ---
 #### Evidencias de reuniones
 * [Actas de reunión](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Actas)
