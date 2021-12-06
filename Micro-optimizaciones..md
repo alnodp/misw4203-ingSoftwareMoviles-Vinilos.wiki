@@ -1,5 +1,5 @@
 ## Lint
-Debido a los resultados obtenidos de las 2 previas iteraciones, durante el desarrollo de esta iteración se aplicó las recomendaciones de las anteriores semanas para favorecer el desempeño de la aplicación. No obstante, con ayuda de Lint se logró microoptimizar realizando lo siguiente:
+Teniendo en cuenta los resultados obtenidos en las dos iteraciones previas y para lograr los resultados del desarrollo de esta iteración se aplicaron las recomendaciones de las anteriores semanas para favorecer el desempeño de la aplicación. No obstante, con ayuda de Lint se logró microoptimizar realizando lo siguiente:
 
 ### Recursos no utilizados
 Se eliminaron los siguientes recursos no utilizados para disminuir el tamaño del apk:
