@@ -42,7 +42,7 @@
   1.  [Resultados Pruebas E2E](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-de-pruebas-Sprint-3)
   2.  [Resultados Pruebas Monkey](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Resultados-pruebas-monkey)
 
-* [Análisis de accesibilidad - Draft](https://uniandes.sharepoint.com/:w:/s/IngSWmoviles-Grupo-202115/EZ8BCwpbRp9PhHC-x9hHzaABnOpOfVB6TDdw7dyHuHSUKQ?e=uRPtLm)
+* [Análisis de accesibilidad](https://uniandes.sharepoint.com/:b:/s/IngSWmoviles-Grupo-202115/EdOdeYO3dnlGkkpJfrxMABoB52xBffBYlb9Hb9BoJLs9sw?e=ieMeb2)
 
 * [Retrospectiva Iteracion 3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Retrospectiva-Sprint-2)
 * [Reportes JIRA Iteracion 3](https://github.com/alnodp/misw4203-ingSoftwareMoviles-Vinilos/wiki/Reportes-Sprint-2)
